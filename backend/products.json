@@ -1,0 +1,7 @@
+[
+  {"id":1,"name":"Smartwatch","category":"Wearables","price":120},
+  {"id":2,"name":"Wireless Earbuds","category":"Audio","price":80},
+  {"id":3,"name":"Gaming Mouse","category":"Peripherals","price":60},
+  {"id":4,"name":"Portable Speaker","category":"Audio","price":40},
+  {"id":5,"name":"VR Headset","category":"Gaming","price":300}
+]
